@@ -6,7 +6,7 @@ author_profile: true
 google_site_verification : qLmB3ZHKKYmvqD7qykfvK5XK4WaMZYXM-dFR-ZyAkmo
 ---
 
-**Last updated: 1 Nov 2021**
+**Last updated: 12 Dec 2026**
 
 Grant(s)
 ------
@@ -16,6 +16,7 @@ Grant(s)
 Awards
 ------
 
+* IEEE TBME Best Paper Award (second place), 2026 
 * IEEE-EMBS Best Paper Award 2019-20, 2021
 * [Bernd Fischer Award](https://www.uni-luebeck.de/aktuelles/nachricht/artikel/die-preise-der-universitaet-2018.html) for best PhD thesis, University of Lübeck, 2018
 * Signal Processing Society (SPS) Travel Grant, ICASSP 2016
