@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 google_site_verification : qLmB3ZHKKYmvqD7qykfvK5XK4WaMZYXM-dFR-ZyAkmo
 ---
-**Last updated: 23 August 2026**
+**Last updated: 12 Dec 2026**
  <br>
  
   _<u>Note:</u> PDF is for personal use only. Copyrights are reserved by Publishers_
@@ -21,16 +21,16 @@ J. Luo, Q. Yang, J. He, Y. Hua, Z. Lian, Y. Li, S. Song, W. Wu, D. Wang, S. Shen
 
 P. X. Nguyen, **H. Phan**, H. Pham, C. Chatzichristos, B. Vandenberk, M. De Vos. ___ECG-Soup: Harnessing Multi-Layer Synergy for ECG Foundation Models___, *arXiv preprint arXiv:2509.00102*, 2025 [[PDF]](https://arxiv.org/pdf/2509.00102v2)
 
-J. Luo, **H. Phan**, L. Wang, J. Reiss. ___Heterogeneous bimodal attention fusion for speech emotion recognition___, *arXiv preprint arXiv:2503.06405*, 2025 [[PDF]](https://arxiv.org/abs/2503.06405)
-
 O. Y. Chén, D. T. Vũ, C. S. Diaz, J. S. Bodelet, **H. Phan**, G. Allali, V.-D. Nguyen, H. Cao, X. He, Y. Müller, B. Zhi, H. Shou, H. Zhang, W. He, X. Wang, M. Munafò, N. L. Trung, G. Nagels, P. Ryvlin, G. Pantaleo. ___Residual Partial Least Squares Learning: Brain Cortical Thickness Simultaneously Predicts Eight Non-pairwise-correlated Behavioural and Disease Outcomes in Alzheimer’s Disease___. *bioRxiv*, DOI:2024.03.11.584383, 2024 [[PDF]](https://www.biorxiv.org/content/10.1101/2024.03.11.584383v3)
 
 2026
 ------
 
-T.-K. Doan, V.-C. Nguyen, T.-H. Tran, Q. H. Pham, N.-S. Vu, **H. Phan**, P. L. Nguyen, D. H. Le, N. Simidjievski, V.-T. Nguyen. ___MAGE: Towards Generalizable Multi-timescale EEG Representations___, *Proc. NeurIPS*, 2026 <br/><span style="color:red">*(Accepted)*</span>
+J. Luo, **H. Phan**, L. Wang, J. Reiss. ___Heterogeneous Bimodal Attention Fusion for Speech Emotion Recognition___, *Speech Communication*, 2026 [[Preprint]](https://arxiv.org/abs/2503.06405) <br/><span style="color:red">*(Accepted)*</span>
 
-J. Zhang, Z. Pang, M. Li, Y. Wang, G. Dong, C. Xue, Y. Wu, Z. Li, **H. Phan**, S. Zhao, B. Schuller, J Luo. ___Modality Disentangled Learning for Incomplete Multimodal Emotion Recognition: A Primitive Memory Distillation Perspective___, *Proc. EMNLP (Findings)*, 2026 <br/><span style="color:red">*(Accepted)*</span>
+T.-K. Doan, V.-C. Nguyen, T.-H. Tran, Q. H. Pham, N.-S. Vu, **H. Phan**, P. L. Nguyen, D. H. Le, N. Simidjievski, V.-T. Nguyen. ___MAGE: Towards Generalizable Multi-timescale EEG Representations___, *Proc. NeurIPS*, 2026 [[PDF]](https://openreview.net/pdf?id=cBtjuprKBt)
+
+J. Zhang, Z. Pang, M. Li, Y. Wang, G. Dong, C. Xue, Y. Wu, Z. Li, **H. Phan**, S. Zhao, B. Schuller, J Luo. ___Modality Disentangled Learning for Incomplete Multimodal Emotion Recognition: A Primitive Memory Distillation Perspective___, *Proc. EMNLP (Findings)*, 2026 [[PDF]](https://aclanthology.org/2026.findings-emnlp.2220.pdf)
 
 J. Luo, J. He, S. Shen, L. Wang, **H. Phan**, J. Reiss, L. Haijun, B. Schuller, Z. Fu, S. Song. ___MReactor: Offline Multiple Appropriate Facial Reaction Generation with Hierarchical Cognitive Disentanglement___, *Proc. CVPR (Findings)*, 2026 [[PDF]](https://openaccess.thecvf.com/content/CVPR2026F/papers/Luo_MReactor_Offline_Multiple_Appropriate_Facial_Reaction_Generation_with_Hierarchical_Cognitive_CVPRF_2026_paper.pdf)
 
@@ -141,6 +141,7 @@ E. R. M. Heremans, T. Osselaer, N. Seeuws, **H. Phan**, D. Testelmans, M. De Vos
 S. Singh, **H. Phan**, E. Benetos. ___HyperNetworks for Sound Event Detection: A Proof-Of-Concept___. *30th European Signal Processing Conference (EUSIPCO 2022)*, 2022 [[PDF]](https://eurasip.org/Proceedings/Eusipco/Eusipco2022/pdfs/0000429.pdf)
 
 **H. Phan**, K. B. Mikkelsen, O. Y. Chén, P. Koch, A. Mertins, M. De Vos. ___SleepTransformer: Automatic Sleep Staging with Interpretability and Uncertainty Quantification___. *IEEE Transactions on Biomedical Engineering*, vol. 69, no.8, pp. 2456-2467, 2022 [[Preprint]](https://arxiv.org/abs/2105.11043) [[PDF]](https://ieeexplore.ieee.org/document/9697331) [[Code]](https://github.com/pquochuy/SleepTransformer)
+ <br/><span style="color:red">*(TBME 2026 Best Paper Award (2nd place))*</span>
 
 **H. Phan**, O. Y. Chén, Minh C. Tran, P. Koch, A. Mertins, and M. De Vos. ___XSleepNet: Multi-View Sequential Model for Automatic Sleep Staging___. *IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)*, vol. 44, no. 9, pp. 5903-5915, 2022 [[Preprint]](https://arxiv.org/abs/2007.05492)[[PDF]](https://ieeexplore.ieee.org/document/9392272)[[Code]](https://github.com/pquochuy/xsleepnet)
 
