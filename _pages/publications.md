@@ -23,6 +23,11 @@ P. X. Nguyen, **H. Phan**, H. Pham, C. Chatzichristos, B. Vandenberk, M. De Vos.
 
 O. Y. Chén, D. T. Vũ, C. S. Diaz, J. S. Bodelet, **H. Phan**, G. Allali, V.-D. Nguyen, H. Cao, X. He, Y. Müller, B. Zhi, H. Shou, H. Zhang, W. He, X. Wang, M. Munafò, N. L. Trung, G. Nagels, P. Ryvlin, G. Pantaleo. ___Residual Partial Least Squares Learning: Brain Cortical Thickness Simultaneously Predicts Eight Non-pairwise-correlated Behavioural and Disease Outcomes in Alzheimer’s Disease___. *bioRxiv*, DOI:2024.03.11.584383, 2024 [[PDF]](https://www.biorxiv.org/content/10.1101/2024.03.11.584383v3)
 
+2027
+------
+
+H.-N. Tran, C.-H. Phung, N.-M. Nguyen, D. H. Le, **H. Phan**, N.-S. Vu, V.-T. Nguyen, P. L. Nguyen. ___Learning Consistent Multimodal Representations under Missing-Not-at-Random Shifts___, *Proc. ICLR*, 2027 <br/><span style="color:red">*(Accepted)*</span>
+
 2026
 ------
 
